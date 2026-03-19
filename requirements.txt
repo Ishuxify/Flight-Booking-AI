@@ -1,0 +1,28 @@
+# ─────────────────────────────────────────────────────────────────
+#  FlightBot AI — Python Dependencies  (Python 3.11+)
+#  Install: pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────────
+
+# UI
+streamlit>=1.35.0
+
+
+google-genai>=0.8.0             # Gemini 2.0 Flash (FREE) ← recommended
+groq>=0.9.0                     # Groq / Llama 3 (FREE, ultra-fast)
+# openai>=1.30.0                # OpenAI GPT-4o (paid, optional)
+
+# Payments
+razorpay>=1.4.0
+
+# HTTP — used in amadeus_client.py for Sky Scrapper API calls
+# BUG FIX #6b: 'requests' was used but not listed in requirements.
+requests>=2.31.0
+
+# Retry logic — used in llm_client.py
+# BUG FIX #6c: 'tenacity' was imported but missing from requirements.
+tenacity>=8.2.0
+
+# Env management
+python-dotenv>=1.0.0
+
+# sqlite3 is built into Python 3 — no install needed
